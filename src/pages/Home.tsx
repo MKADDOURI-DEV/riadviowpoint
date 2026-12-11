@@ -5,7 +5,7 @@ import { useReveal } from '@/hooks/useReveal';
 import { rooms } from '@/data/rooms';
 import { services } from '@/data/services';
 import { contactInfo } from '@/data/services';
-import { siteImages } from '@/data/images';
+import { siteImages, heroVideo } from '@/data/images';
 import RoomCard from '@/components/RoomCard';
 import BookingWidget from '@/components/BookingWidget';
 import * as LucideIcons from 'lucide-react';
@@ -14,7 +14,9 @@ export default function Home() {
   const { lang, t } = useLang();
   const ref = useReveal<HTMLDivElement>();
 
-  const featuredRooms = rooms.slice(0, 3);
+  const featuredRooms = ['badiaa', 'terasse-family', 'djemila']
+    .map((slug) => rooms.find((r) => r.slug === slug))
+    .filter((r): r is NonNullable<typeof r> => Boolean(r));
 
   const whyStayItems = [
     { icon: MapPin, title: t.home.whyStay1Title, text: t.home.whyStay1Text },
@@ -61,11 +63,18 @@ export default function Home() {
       {/* HERO */}
       <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <img
-            src={siteImages.heroRiad}
-            alt="Riad Viewpoint courtyard"
+          <video
             className="w-full h-full object-cover"
-          />
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster={heroVideo.poster}
+            aria-hidden="true"
+          >
+            <source src={heroVideo.src} type="video/mp4" />
+          </video>
           <div className="absolute inset-0 bg-gradient-to-b from-[#2c2620]/50 via-[#2c2620]/30 to-[#2c2620]/60" />
         </div>
 

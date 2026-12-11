@@ -110,6 +110,14 @@ export const propertyInfo: FacilityInfo[] = [
     },
   },
   {
+    label: { en: 'Airport Transfer', fr: 'Transfert aéroport', ar: 'النقل من المطار' },
+    value: {
+      en: 'Taxi €20 (1–3 guests) · Tourist transport €30 (1–6 guests)',
+      fr: 'Taxi 20 € (1 à 3 pers.) · Transport touristique 30 € (1 à 6 pers.)',
+      ar: 'سيارة أجرة 20 € (1–3 أشخاص) · نقل سياحي 30 € (1–6 أشخاص)',
+    },
+  },
+  {
     label: { en: 'Total Bedrooms', fr: 'Chambres totales', ar: 'إجمالي الغرف' },
     value: { en: '13 bedrooms', fr: '13 chambres', ar: '13 غرفة' },
   },
@@ -125,18 +133,31 @@ export const propertyInfo: FacilityInfo[] = [
 
 export const contactInfo = {
   address: {
-    en: 'Derb Sidi Musa, Medina of Marrakech, Morocco',
-    fr: 'Derb Sidi Musa, Médina de Marrakech, Maroc',
-    ar: 'درب سيدي موسى، المدينة القديمة، مراكش، المغرب',
+    en: '102 Derb Makina, Rue de Berrima, Medina of Marrakech 40000, Morocco',
+    fr: '102 Derb Makina, Rue de Berrima, Médina de Marrakech 40000, Maroc',
+    ar: '102 درب المكينة، زنقة برّيمة، المدينة القديمة، مراكش 40000، المغرب',
   },
-  email: 'contact@riadviewpoint.com',
-  phone: '+212 5 24 00 00 00',
-  whatsapp: '+212 6 00 00 00 00',
-  mapsUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d332.4!2d-7.9891!3d31.6255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM3JzMxLjgiTiA3wrA1OScyMC43Ilc!5e0!3m2!1sen!2sma!4v1700000000000',
-  mapsLink: 'https://www.google.com/maps/search/?api=1&query=31.6255,-7.9891',
+  email: 'inforiadvp@gmail.com',
+  phone: '+212 6 68 76 01 65',
+  whatsapp: '+212 6 68 76 01 65',
+  mapsUrl: 'https://maps.google.com/maps?q=31.6175726,-7.9829697&z=16&output=embed',
+  mapsLink: 'https://www.google.com/maps/search/?api=1&query=31.6175726,-7.9829697',
   social: {
     instagram: 'https://instagram.com',
     facebook: 'https://facebook.com',
     tripadvisor: 'https://tripadvisor.com',
   },
 };
+
+export const nearbySites: { name: { en: string; fr: string; ar: string }; distance: string }[] = [
+  { name: { en: 'El Badi Palace', fr: 'Palais El Badi', ar: 'قصر البديع' }, distance: '0.2 km' },
+  { name: { en: 'Bahia Palace', fr: 'Palais de la Bahia', ar: 'قصر الباهية' }, distance: '0.5 km' },
+  { name: { en: 'Saadian Tombs', fr: 'Tombeaux Saadiens', ar: 'المقابر السعدية' }, distance: '0.5 km' },
+  { name: { en: 'Moulay El Yazid Mosque', fr: 'Mosquée Moulay El Yazid', ar: 'مسجد مولاي اليزيد' }, distance: '0.5 km' },
+  { name: { en: 'Dar Si Said Museum', fr: 'Musée Dar Si Said', ar: 'متحف دار سي سعيد' }, distance: '0.6 km' },
+  { name: { en: 'Jemaa el-Fna Square', fr: 'Place Jemaa el-Fna', ar: 'ساحة جامع الفنا' }, distance: '1.1 km' },
+  { name: { en: 'Koutoubia Mosque', fr: 'Mosquée Koutoubia', ar: 'مسجد الكتبية' }, distance: '1.2 km' },
+  { name: { en: 'Souks of the Medina', fr: 'Souks de la Médina', ar: 'أسواق المدينة' }, distance: '1.2 km' },
+  { name: { en: 'Marrakech Museum', fr: 'Musée de Marrakech', ar: 'متحف مراكش' }, distance: '1.5 km' },
+  { name: { en: 'Majorelle Garden', fr: 'Jardin Majorelle', ar: 'حديقة ماجوريل' }, distance: '3 km' },
+];

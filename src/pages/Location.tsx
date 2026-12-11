@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Navigation } from 'lucide-react';
 import { useLang } from '@/hooks/useLang';
 import { useReveal } from '@/hooks/useReveal';
-import { contactInfo, propertyInfo } from '@/data/services';
+import { contactInfo, propertyInfo, nearbySites } from '@/data/services';
 import { siteImages } from '@/data/images';
 import PageHero from '@/components/PageHero';
 
@@ -21,7 +21,7 @@ export default function Location() {
             <div className="reveal">
               <div className="relative aspect-[4/3] overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d332.4!2d-7.9891!3d31.6255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM3JzMxLjgiTiA3wrA1OScyMC43Ilc!5e0!3m2!1sen!2sma!4v1700000000000"
+                  src={contactInfo.mapsUrl}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -86,6 +86,20 @@ export default function Location() {
                     <div key={i} className="flex justify-between text-sm">
                       <span className="text-[#8a7e6e]">{info.label[lang]}</span>
                       <span className="text-[#2c2620] font-medium text-right">{info.value[lang]}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="bg-white p-6 mt-6">
+                <h3 className="text-lg font-serif text-[#2c2620] mb-4">
+                  {lang === 'fr' ? 'À proximité' : lang === 'ar' ? 'بالقرب منا' : 'Nearby'}
+                </h3>
+                <div className="space-y-3">
+                  {nearbySites.map((site, i) => (
+                    <div key={i} className="flex justify-between text-sm">
+                      <span className="text-[#8a7e6e]">{site.name[lang]}</span>
+                      <span className="text-[#2c2620] font-medium text-right">{site.distance}</span>
                     </div>
                   ))}
                 </div>
