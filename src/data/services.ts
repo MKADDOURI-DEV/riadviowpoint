@@ -140,6 +140,7 @@ export const contactInfo = {
   email: 'inforiadvp@gmail.com',
   phone: '+212 6 68 76 01 65',
   whatsapp: '+212 6 68 76 01 65',
+  bookingUrl: 'https://view-point.nozoul.ma/#/be/ad075cdd-3858-465f-a289-60e3d5fcd7a1/book',
   mapsUrl: 'https://maps.google.com/maps?q=31.6175726,-7.9829697&z=16&output=embed',
   mapsLink: 'https://www.google.com/maps/search/?api=1&query=31.6175726,-7.9829697',
   social: {

@@ -7,7 +7,6 @@ import { services } from '@/data/services';
 import { contactInfo } from '@/data/services';
 import { siteImages, heroVideo } from '@/data/images';
 import RoomCard from '@/components/RoomCard';
-import BookingWidget from '@/components/BookingWidget';
 import * as LucideIcons from 'lucide-react';
 
 export default function Home() {
