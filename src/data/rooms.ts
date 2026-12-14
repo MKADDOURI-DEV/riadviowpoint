@@ -36,10 +36,12 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08218.jpg',
-      '/images/rvp-08203.jpg',
+      '/images/rvp-08043.jpg',
+      '/images/rvp-08058.jpg',
+      '/images/rvp-08077.jpg',
+      '/images/rvp-08478.jpg',
+      '/images/rvp-08248.jpg',
       '/images/rvp-08260.jpg',
-      '/images/rvp-08233.jpg',
     ],
   },
   {
@@ -66,10 +68,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08425.jpg',
-      '/images/rvp-08413.jpg',
-      '/images/rvp-08444.jpg',
-      '/images/rvp-08458.jpg',
+      '/images/rvp-08624.jpg',
+      '/images/rvp-08657.jpg',
+      '/images/rvp-08642.jpg',
+      '/images/rvp-08672.jpg',
     ],
   },
   {
@@ -96,10 +98,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08233.jpg',
-      '/images/rvp-08218.jpg',
-      '/images/rvp-08248.jpg',
-      '/images/rvp-08203.jpg',
+      '/images/rvp-08879.jpg',
+      '/images/rvp-08861.jpg',
+      '/images/rvp-08923.jpg',
+      '/images/rvp-08891.jpg',
     ],
   },
   {
@@ -126,10 +128,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08058.jpg',
-      '/images/rvp-08043.jpg',
-      '/images/rvp-08478.jpg',
-      '/images/rvp-08098.jpg',
+      '/images/rvp-08233.jpg',
+      '/images/rvp-08218.jpg',
+      '/images/rvp-08203.jpg',
+      '/images/rvp-08110.jpg',
     ],
   },
   {
@@ -156,9 +158,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08386.jpg',
-      '/images/rvp-08326.jpg',
-      '/images/rvp-08353.jpg',
+      '/images/rvp-08478.jpg',
+      '/images/rvp-08077.jpg',
+      '/images/rvp-08058.jpg',
+      '/images/rvp-08260.jpg',
     ],
   },
   {
@@ -185,9 +188,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08341.jpg',
-      '/images/rvp-08311.jpg',
-      '/images/rvp-08371.jpg',
+      '/images/rvp-08825.jpg',
+      '/images/rvp-08786.jpg',
+      '/images/rvp-08813.jpg',
+      '/images/rvp-08801.jpg',
     ],
   },
   {
@@ -214,10 +218,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08077.jpg',
-      '/images/rvp-08478.jpg',
-      '/images/rvp-08043.jpg',
-      '/images/rvp-08110.jpg',
+      '/images/rvp-08425.jpg',
+      '/images/rvp-08413.jpg',
+      '/images/rvp-08458.jpg',
+      '/images/rvp-08444.jpg',
     ],
   },
   {
@@ -245,9 +249,9 @@ export const rooms: Room[] = [
     ],
     images: [
       '/images/rvp-08413.jpg',
-      '/images/rvp-08341.jpg',
       '/images/rvp-08425.jpg',
-      '/images/rvp-08371.jpg',
+      '/images/rvp-08444.jpg',
+      '/images/rvp-08458.jpg',
     ],
   },
   {
@@ -277,7 +281,9 @@ export const rooms: Room[] = [
       '/images/rvp-08311.jpg',
       '/images/rvp-08386.jpg',
       '/images/rvp-08326.jpg',
+      '/images/rvp-08341.jpg',
       '/images/rvp-08353.jpg',
+      '/images/rvp-08371.jpg',
     ],
   },
   {
@@ -304,10 +310,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08478.jpg',
-      '/images/rvp-08077.jpg',
-      '/images/rvp-08110.jpg',
-      '/images/rvp-08260.jpg',
+      '/images/rvp-08786.jpg',
+      '/images/rvp-08825.jpg',
+      '/images/rvp-08801.jpg',
+      '/images/rvp-08813.jpg',
     ],
   },
   {
@@ -334,10 +340,10 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08203.jpg',
-      '/images/rvp-08218.jpg',
-      '/images/rvp-08233.jpg',
-      '/images/rvp-08248.jpg',
+      '/images/rvp-08861.jpg',
+      '/images/rvp-08879.jpg',
+      '/images/rvp-08891.jpg',
+      '/images/rvp-08923.jpg',
     ],
   },
   {
@@ -364,10 +370,11 @@ export const rooms: Room[] = [
       { en: 'En-suite bathroom', fr: 'Salle de bain privative', ar: 'حمام خاص' },
     ],
     images: [
-      '/images/rvp-08043.jpg',
-      '/images/rvp-08058.jpg',
-      '/images/rvp-08077.jpg',
+      '/images/rvp-08203.jpg',
+      '/images/rvp-08218.jpg',
+      '/images/rvp-08233.jpg',
       '/images/rvp-08098.jpg',
+      '/images/rvp-08110.jpg',
     ],
   },
 ];
